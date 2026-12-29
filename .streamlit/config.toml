@@ -1,0 +1,13 @@
+[theme]
+primaryColor = "#C9828A"
+backgroundColor = "#FFF9F7"
+secondaryBackgroundColor = "#FBEDEA"
+textColor = "#49363D"
+font = "sans serif"
+
+[server]
+headless = true
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
